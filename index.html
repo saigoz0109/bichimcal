@@ -6,6 +6,9 @@
   <title>비침달력 — 바탕화면에 비치는 달력</title>
   <meta name="description" content="비침달력은 Windows 바탕화면에 띄워 두는 반투명 달력입니다. 무료이고 광고가 없습니다.">
   <link rel="canonical" href="https://bichimcal.com/">
+  <link rel="alternate" hreflang="ko" href="https://bichimcal.com/">
+  <link rel="alternate" hreflang="en" href="https://bichimcal.com/en/">
+  <link rel="alternate" hreflang="x-default" href="https://bichimcal.com/en/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="비침달력 — 바탕화면에 비치는 달력">
   <meta property="og:description" content="비침달력은 Windows 바탕화면에 띄워 두는 반투명 달력입니다. 무료이고 광고가 없습니다.">
@@ -26,8 +29,9 @@
       <nav class="site-nav" aria-label="주요 메뉴">
         <ul>
           <li><a href="#features">기능</a></li>
-          <li><a href="#google">구글 캘린더</a></li>
+          <li><a href="#google">캘린더 연결</a></li>
           <li><a href="privacy.html">개인정보처리방침</a></li>
+          <li class="lang-switch"><span aria-current="true">한국어</span><a href="en/" lang="en" hreflang="en">English</a></li>
         </ul>
       </nav>
     </div>
@@ -92,12 +96,16 @@
             <dd>투명도와 배경 사진을 고르고, 위치를 잠그면 바탕화면 보기(Win+D)를 눌러도 달력이 남습니다.</dd>
           </div>
           <div class="dl-row">
-            <dt>내 사이트 창</dt>
-            <dd>메일이나 자주 쓰는 홈페이지를 별도 창으로 띄웁니다. 자동 로그인은 Windows 자격 증명에 직접 넣어 둔 경우에만 하며, 앱은 비밀번호를 저장하지 않습니다.</dd>
+            <dt>구글·iCloud 캘린더</dt>
+            <dd>원하면 연결해서 구글이나 iPhone의 일정을 함께 봅니다. 보기만 할지, 달력에서 고친 일정을 그쪽에도 반영할지는 직접 고릅니다.</dd>
           </div>
           <div class="dl-row">
-            <dt>구글 캘린더</dt>
-            <dd>원하면 연결해서 두 곳의 일정을 똑같이 맞춥니다.</dd>
+            <dt>내 사이트</dt>
+            <dd>메일이나 자주 쓰는 홈페이지를 8개까지 등록해 달력과 같은 창에서 번갈아 봅니다. 간단히 보는 용도라 안 되는 사이트가 많고, 구글 로그인은 구글 정책상 되지 않아 기본 브라우저에서 엽니다.</dd>
+          </div>
+          <div class="dl-row">
+            <dt>한국어와 English</dt>
+            <dd>설정에서 화면 언어를 고를 수 있습니다.</dd>
           </div>
         </dl>
 
@@ -129,9 +137,10 @@
       </section>
 
       <section class="section" id="google">
-        <h2>구글 캘린더 연결</h2>
-        <p>연결은 선택입니다. 설정에서 "Google 로그인"을 누르고 동의했을 때만 아래 권한을 쓰며, 연결하지 않아도 달력은 그대로 쓸 수 있습니다.</p>
-
+        <h2>캘린더 연결</h2>
+        <p>연결은 선택입니다. 연결하지 않아도 달력은 그대로 쓸 수 있습니다. 처음에는 <strong>읽기 전용</strong>이며, 달력에서 일정을 추가하거나 고치려면 설정에서 <strong>읽기·쓰기</strong>를 고릅니다.</p>
+        <h3>구글 캘린더</h3>
+        <p>설정에서 "Google 로그인"을 누르고 동의했을 때만 아래 권한을 씁니다.</p>
         <table class="data-table">
           <thead>
             <tr>
@@ -141,8 +150,12 @@
           </thead>
           <tbody>
             <tr>
+              <td data-label="권한">캘린더 일정 보기 (<code>calendar.events.readonly</code>)</td>
+              <td data-label="쓰는 이유">읽기 전용일 때. 구글 일정을 달력에 보여 줍니다.</td>
+            </tr>
+            <tr>
               <td data-label="권한">캘린더 일정 보기·편집 (<code>calendar.events</code>)</td>
-              <td data-label="쓰는 이유">구글 일정을 달력에 보여 주고, 사용자가 앱에서 추가·수정·삭제한 내용을 구글 캘린더에 반영합니다.</td>
+              <td data-label="쓰는 이유">읽기·쓰기를 골랐을 때만. 사용자가 앱에서 추가·수정·삭제한 내용을 구글 캘린더에 반영합니다.</td>
             </tr>
             <tr>
               <td data-label="권한">캘린더 목록 보기 (<code>calendar.calendarlist.readonly</code>)</td>
@@ -154,19 +167,15 @@
             </tr>
           </tbody>
         </table>
-
-        <p>일정은 사용자의 PC와 구글 사이에서만 오갑니다. 개발자는 사용자의 일정을 받거나 볼 수 없습니다. 자세한 내용은 <a href="privacy.html">개인정보처리방침</a>에 있습니다.</p>
+        <h3>iCloud 캘린더</h3>
+        <p>Apple 계정 페이지에서 만든 <strong>앱 암호</strong>로 연결합니다. 앱 암호는 Windows 계정으로 암호화해 사용자의 PC에만 저장하고 iCloud에만 보냅니다.</p>
+        <p>일정은 사용자의 PC와 구글·iCloud 사이에서만 오갑니다. 개발자는 사용자의 일정을 받거나 볼 수 없습니다. 자세한 내용은 <a href="privacy.html">개인정보처리방침</a>에 있습니다.</p>
       </section>
 
       <section class="section" id="contact">
         <h2>문의와 후원</h2>
-        <p>사용 중 궁금한 점이나 오류는 메일로 보내 주세요. <a href="mailto:help@bichimcal.com">help@bichimcal.com</a></p>
+        <p>사용 중 문제가 생기면 앱의 설정 → 정보에서 바로 보낼 수 있습니다. 궁금한 점은 메일로 보내 주세요. <a href="mailto:help@bichimcal.com">help@bichimcal.com</a></p>
         <p>비침달력이 마음에 들면 <a href="https://buymeacoffee.com/saigoz0191">Buy Me a Coffee</a>에서 후원할 수 있습니다. 후원하지 않아도 모든 기능을 똑같이 쓸 수 있습니다.</p>
-      </section>
-
-      <section class="section" id="about" lang="en">
-        <h2>About this app</h2>
-        <p>Bichim Calendar (<span lang="ko">비침달력</span>) is a free, ad-free translucent desktop calendar for Windows. If you choose to connect Google Calendar, the app shows your events on the desktop and writes back the events you add, edit or delete in the app. It uses <code>calendar.events</code>, <code>calendar.calendarlist.readonly</code> and your email address only for this. The data stays on your PC; the developer has no server and never receives it. See the <a href="privacy.html#en">privacy policy</a>.</p>
       </section>
     </div>
   </main>
