@@ -1,14 +1,14 @@
 :root {
-  --navy-deep: #111829;
-  --navy-mid: #172038;
-  --navy-ink: #161e31;
-  --navy-muted: #434d63;
-  --hero-text: #f4f6fb;
-  --hero-muted: #c9d1e4;
-  --bg-light: #f8f7f4;
-  --bg-code: #ece9e1;
-  --line: #dedad0;
-  --line-strong: #bfb9ac;
+  --navy-deep: #1c1c1e;
+  --navy-mid: #2a2a2d;
+  --navy-ink: #1d1d1f;
+  --navy-muted: #4a4a4f;
+  --hero-text: #f5f5f7;
+  --hero-muted: #c7c7cc;
+  --bg-light: #f5f5f7;
+  --bg-code: #e8e8ed;
+  --line: #d9d9de;
+  --line-strong: #b8b8bf;
   --accent-warm: #f0a561;
   --accent-link: #9a3b12;
   --accent-link-hover: #732909;
@@ -305,7 +305,7 @@ a.download-button:hover {
     #14192d 100%
   );
   border: 1px solid rgba(255, 255, 255, 0.16);
-  box-shadow: 0 24px 60px rgba(5, 8, 18, 0.52);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.5);
 }
 
 .desktop-frame--day {
@@ -318,8 +318,8 @@ a.download-button:hover {
     #efb076 82%,
     #2f4c69 100%
   );
-  border: 1px solid #cfc9be;
-  box-shadow: 0 14px 36px rgba(22, 30, 49, 0.08);
+  border: 1px solid #d2d2d7;
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.08);
 }
 
 .wallpaper-art {
@@ -337,7 +337,7 @@ a.download-button:hover {
   width: 100%;
   height: auto;
   border-radius: clamp(4px, 0.7vw, 8px);
-  box-shadow: 0 12px 34px rgba(8, 12, 24, 0.3);
+  box-shadow: 0 12px 34px rgba(0, 0, 0, 0.3);
 }
 
 /* Page Headers (Privacy & 404) */
