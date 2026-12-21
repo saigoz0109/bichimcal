@@ -45,7 +45,7 @@
 
     <section class="section">
       <h2>Summary</h2>
-      <p>Bichim Calendar has no server of its own. Your events and settings are stored on your PC. The developer receives only the problem reports and emails that you choose to send. The app does not collect usage data and has no ads.</p>
+      <p>Bichim Calendar has no server of its own. Your events and settings are stored on your computer. The developer receives only the problem reports and emails that you choose to send. The app does not collect usage data and has no ads.</p>
     </section>
 
     <section class="section">
@@ -62,47 +62,47 @@
           <tr>
             <td data-label="Information">Events created in the app</td>
             <td data-label="Why">To show them in the calendar</td>
-            <td data-label="Where it is stored">Your PC</td>
+            <td data-label="Where it is stored">Your computer</td>
           </tr>
           <tr>
             <td data-label="Information">Google calendar list and events (if connected)</td>
             <td data-label="Why">To show them in the calendar and, with Read and write, to save your changes to Google</td>
-            <td data-label="Where it is stored">Your PC (a copy) and your Google Account</td>
+            <td data-label="Where it is stored">Your computer (a copy) and your Google Account</td>
           </tr>
           <tr>
             <td data-label="Information">Google Account email (if connected)</td>
             <td data-label="Why">To show which account is connected</td>
-            <td data-label="Where it is stored">Your PC</td>
+            <td data-label="Where it is stored">Your computer</td>
           </tr>
           <tr>
             <td data-label="Information">Google sign-in token (if connected)</td>
             <td data-label="Why">To connect to Google Calendar</td>
-            <td data-label="Where it is stored">Your PC, encrypted with your Windows account</td>
+            <td data-label="Where it is stored">Your computer (encrypted with your Windows account on Windows, macOS Keychain on Mac)</td>
           </tr>
           <tr>
             <td data-label="Information">iCloud calendar list and events (if connected)</td>
             <td data-label="Why">To show them in the calendar and, with Read and write, to save your changes to iCloud</td>
-            <td data-label="Where it is stored">Your PC (a copy) and your iCloud</td>
+            <td data-label="Where it is stored">Your computer (a copy) and your iCloud</td>
           </tr>
           <tr>
             <td data-label="Information">Apple Account email and app-specific password (if connected)</td>
             <td data-label="Why">To connect to iCloud Calendar and show which account is connected</td>
-            <td data-label="Where it is stored">Your PC, encrypted with your Windows account</td>
+            <td data-label="Where it is stored">Your computer (encrypted with your Windows account on Windows, macOS Keychain on Mac)</td>
           </tr>
           <tr>
             <td data-label="Information">Addresses and sign-in state (cookies) of your sites</td>
             <td data-label="Why">To show the sites</td>
-            <td data-label="Where it is stored">Your PC</td>
+            <td data-label="Where it is stored">Your computer</td>
           </tr>
           <tr>
-            <td data-label="Information">Sign-in details for your sites (if you save them)</td>
+            <td data-label="Information">Sign-in details for your sites (if you save them on Windows)</td>
             <td data-label="Why">To fill in sign-in fields</td>
-            <td data-label="Where it is stored">Windows Credential Manager on your PC</td>
+            <td data-label="Where it is stored">Windows Credential Manager on your computer (not saved on Mac)</td>
           </tr>
           <tr>
             <td data-label="Information">App settings, background photos, error log</td>
             <td data-label="Why">To keep your settings and look into problems</td>
-            <td data-label="Where it is stored">Your PC</td>
+            <td data-label="Where it is stored">Your computer</td>
           </tr>
           <tr>
             <td data-label="Information">Problem reports (if you send them)</td>
@@ -134,11 +134,11 @@
           </div>
           <div class="dl-row">
             <dt>Protection</dt>
-            <dd>Communication with Google is encrypted with HTTPS, and the sign-in token is stored encrypted with your Windows account.</dd>
+            <dd>Communication with Google is encrypted with HTTPS. The sign-in token is stored encrypted with your Windows account on Windows, and with the macOS Keychain on Mac.</dd>
           </div>
           <div class="dl-row">
             <dt>Keeping and deleting</dt>
-            <dd>When you disconnect in Settings, the app deletes the token and the copy of your Google events from your PC and asks Google to revoke the permission. You can also disconnect on the <a href="https://myaccount.google.com/permissions">connected apps page</a> of your Google Account. The original events in Google Calendar are not deleted.</dd>
+            <dd>When you disconnect in Settings, the app deletes the token and the copy of your Google events from your computer and asks Google to revoke the permission. You can also disconnect on the <a href="https://myaccount.google.com/permissions">connected apps page</a> of your Google Account. The original events in Google Calendar are not deleted.</dd>
           </div>
       </dl>
       <p>Bichim Calendar's use of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
@@ -147,20 +147,20 @@
     <section class="section" id="icloud">
       <h2>iCloud Calendar</h2>
       <p>You connect with an app-specific password that you create, not your Apple Account password. It is used only to sign in to iCloud and is not sent anywhere else. With Read-only, the app does not change your iCloud events.</p>
-      <p>When you disconnect in Settings, the app deletes your Apple Account email, the app-specific password and the copy of your iCloud events from your PC. The original events in iCloud are not deleted. You can revoke the app-specific password itself on your Apple Account page.</p>
+      <p>When you disconnect in Settings, the app deletes your Apple Account email, the app-specific password and the copy of your iCloud events from your computer. The original events in iCloud are not deleted. You can revoke the app-specific password itself on your Apple Account page.</p>
     </section>
 
     <section class="section" id="sites">
       <h2>Your sites and sign-in details</h2>
       <p>The sites you add open inside the calendar window as they are. Each site handles your information under its own policy.</p>
-      <p>When you sign in on a site, the app briefly holds the user name and password you entered and asks whether to save them. They are put in Windows Credential Manager only if you press <strong>Save</strong>, and are otherwise discarded. They are never saved in the app's own files.</p>
+      <p>Saving sign-in details works only on Windows; on Mac they are not saved. On Windows, when you sign in on a site, the app briefly holds the user name and password you entered and asks whether to save them. They are put in Windows Credential Manager only if you press <strong>Save</strong>, and are otherwise discarded. They are never saved in the app's own files.</p>
       <p>Saved details are entered only in the sign-in fields of the same address, only when you press <strong>Fill in</strong>, and are not sent anywhere else. You can delete them with the 🔑 button on the site or in Windows Credential Manager. Other programs running under the same Windows account can also read Credential Manager.</p>
     </section>
 
     <section class="section" id="report">
       <h2>Problem reports</h2>
       <p>A report is sent only when you press <strong>Send</strong> under <strong>Report a problem</strong> in Settings. Nothing is sent by itself.</p>
-      <p>It contains your description, your email address if you enter one for a reply, the app and Windows versions, screen size and some app settings, whether calendars are connected, and the error log. It does not include your events, passwords or the addresses of your sites. Email addresses and your Windows user name are removed from the log before it is sent.</p>
+      <p>It contains your description, your email address if you enter one for a reply, the app and operating system versions, screen size and some app settings, whether calendars are connected, and the error log. It does not include your events, passwords or the addresses of your sites. Email addresses and your operating system user name are removed from the log before it is sent.</p>
       <p>The report goes through Google's servers (Google Apps Script) to the developer's mailbox. It is used only to look into the problem and reply, and is deleted if you ask.</p>
     </section>
 
@@ -218,7 +218,7 @@
 
     <section class="section">
       <h2>Deleting everything</h2>
-      <p>Uninstall the app and delete the <code>%APPDATA%\bichim-calendar</code> folder to delete the information the app stored. Sign-in details saved in Windows Credential Manager must be deleted there.</p>
+      <p>Uninstall the app and delete the app data folder to delete the information the app stored. The folder is <code>%APPDATA%\bichim-calendar</code> on Windows and <code>~/Library/Application Support/bichim-calendar</code> on Mac. Sign-in details saved in Windows Credential Manager must be deleted there.</p>
     </section>
 
     <section class="section">

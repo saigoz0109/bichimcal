@@ -234,6 +234,23 @@ code {
   gap: 0.45rem;
 }
 
+.download-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.9rem 1.25rem;
+  width: 100%;
+  max-width: 36rem;
+  margin-bottom: 0.3rem;
+}
+
+.download-option {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 0.4rem;
+  flex: 1 1 13.5rem;
+}
+
 .download-button {
   display: inline-block;
   background-color: var(--accent-warm);
@@ -244,6 +261,7 @@ code {
   padding: 0.72rem 1.35rem;
   border-radius: 6px;
   text-decoration: none;
+  text-align: center;
   cursor: pointer;
 }
 
