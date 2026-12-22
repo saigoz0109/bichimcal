@@ -350,6 +350,46 @@ a.download-alt:hover {
   box-shadow: 0 12px 34px rgba(0, 0, 0, 0.3);
 }
 
+/* 숨은 입구: 첫 사진(1240x780)의 16일 칸 */
+.app-shot {
+  position: relative;
+  z-index: 1;
+}
+
+.way-out {
+  position: absolute;
+  z-index: 2;
+  left: 34.4%;
+  top: 39.6%;
+  width: 11.2%;
+  height: 14.6%;
+  border-radius: 4px;
+}
+
+.way-out::after {
+  content: attr(data-tip);
+  position: absolute;
+  left: 50%;
+  bottom: calc(100% + 6px);
+  transform: translateX(-50%);
+  padding: 0.3rem 0.65rem;
+  border-radius: 6px;
+  background: var(--hero-text);
+  color: var(--navy-deep);
+  font-size: 0.8125rem;
+  font-weight: 700;
+  line-height: 1.4;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.15s;
+}
+
+.way-out:hover::after,
+.way-out:focus-visible::after {
+  opacity: 1;
+}
+
 /* Page Headers (Privacy & 404) */
 .page-header {
   padding-top: clamp(2.5rem, 5.5vw, 4rem);
