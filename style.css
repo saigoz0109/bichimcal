@@ -276,6 +276,16 @@ a.download-button:hover {
   color: var(--hero-muted);
 }
 
+.download-alt {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+a.download-alt:hover {
+  color: #ffffff;
+}
+
 .download-note {
   margin: 0;
   max-width: 34rem;
