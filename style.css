@@ -525,7 +525,64 @@ a.download-alt:hover {
   gap: 0.35rem 0.55rem;
 }
 
+/* 달력과 따로 쓰는 웹 페이지 안내 */
+.web-card {
+  display: grid;
+  grid-template-columns: minmax(0, 20rem) minmax(0, 1fr);
+  align-items: center;
+  max-width: 52rem;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: #fff;
+  color: var(--navy-ink);
+  text-decoration: none;
+}
+
+.web-card:hover {
+  border-color: var(--line-strong);
+  color: var(--navy-ink);
+}
+
+.web-card img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: left;
+}
+
+.web-card-text {
+  display: grid;
+  gap: 0.25rem;
+  padding: 1.2rem 1.5rem;
+}
+
+.web-card-text strong {
+  font-size: 1.2rem;
+  line-height: 1.35;
+}
+
+.web-card-kind {
+  font-size: 0.85rem;
+  color: var(--navy-muted);
+}
+
+.web-card-go {
+  margin-top: 0.4rem;
+  font-weight: 700;
+  color: var(--accent-link);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
 /* Responsive */
+@media (max-width: 640px) {
+  .web-card {
+    grid-template-columns: 1fr;
+  }
+}
+
 @media (max-width: 640px) {
   .dl-row {
     grid-template-columns: 1fr;
